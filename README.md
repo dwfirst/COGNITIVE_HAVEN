@@ -190,12 +190,11 @@ Speculative upgrades — FSOC links, ARCH-MONOLITH bunker, hexacore-monolith com
 
 ---
 
-## Copyright
+## License & Dual Licensing
 
-Copyright © 2026 Dwane Kimbrough (dwfirst). All rights reserved.
+Copyright © 2026 **Dwane Kimbrough** (dwfirst).
 
-No part of this document may be copied, reproduced, distributed, published, modified, or used in any form or by any means without the prior written permission of the author. This repository is published for reading only. It is not open source. It is not open content. It is not a contribution invitation.
+This work is licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**. See [LICENSE](LICENSE) for full terms.
 
-For permission requests, contact the author via GitHub: https://github.com/dwfirst
-
-
+* **Non-Commercial Use:** Free to read, fork, study, and build non-commercial prototypes with mandatory attribution to the author (Dwane Kimbrough / dwfirst).
+* **Commercial Use:** Commercial deployment, integration, or derivative commercial products require a separate commercial license agreement. Contact the author via GitHub (https://github.com).
