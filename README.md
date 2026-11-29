@@ -1,4 +1,4 @@
-# COGNITIVE_HAVEN
+﻿# COGNITIVE_HAVEN
 
 **A speculative blueprint for an autonomous operator node and a distributed ASI coordination core.**
 
@@ -171,7 +171,7 @@ COGNITIVE_HAVEN is an umbrella concept. The following repositories describe indi
 - Not a claim that ASI exists today, or that the architecture described here is fully buildable.
 - Not a doomsday cult, and not a survivalist manifesto.
 - Not a replacement for human judgment. The Operator remains the final arbiter.
-- Not an open concept. All rights reserved (see *Copyright*).
+- Not an unrestricted public-domain release — commercial use requires a separate agreement (see *License & Dual Licensing*).
 
 ---
 
@@ -197,4 +197,4 @@ Copyright © 2026 **Dwane Kimbrough** (dwfirst).
 This work is licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**. See [LICENSE](LICENSE) for full terms.
 
 * **Non-Commercial Use:** Free to read, fork, study, and build non-commercial prototypes with mandatory attribution to the author (Dwane Kimbrough / dwfirst).
-* **Commercial Use:** Commercial deployment, integration, or derivative commercial products require a separate commercial license agreement. Contact the author via GitHub (https://github.comdwfirst).
+* **Commercial Use:** Commercial deployment, integration, or derivative commercial products require a separate commercial license agreement. Contact the author via GitHub (https://github.com).
