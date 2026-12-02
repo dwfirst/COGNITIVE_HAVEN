@@ -94,6 +94,7 @@ The architecture is divided into three interconnected contours, each optimized f
 | Compute core | Local compute cluster. Realistic baseline: COTS mini-PCs or workstation GPUs. Speculative variant: hexagonal symmetry with a central hub, as described in `hexacore-monolith`. | `[COTS]` baseline / `[CONCEPT]` hex variant |
 | Data protection | Server capacity in shielded underground modules, protected from EMP and cyber-physical attack, per the `ARCH-MONOLITH` specification. | `[CONCEPT]` |
 | Communication | Autonomous encrypted links. Realistic today: WireGuard / Tailscale over any available uplink. Speculative: Free-Space Optical Communication (FSOC) between nodes. | `[COTS]` baseline / `[CONCEPT]` FSOC |
+| Quantum & entropy | Hybrid 77 K NV-diamond compute bridge (`cryo_quantum_node`) and 5-layer cryogenic field/CEvNS sensor array supplying non-deterministic physical randomness and entropy sink telemetry (`Camera_multiverse`). | `[PROTO]` / `[CONCEPT]` |
 
 ### Contour C — Cognitive Loop (The Mental Interface)
 
@@ -144,6 +145,11 @@ COGNITIVE_HAVEN is an umbrella concept. The following repositories describe indi
 | matrix_v01 | `matrix_v01` | Structured hypothesis: ASI may need biological cognitive diversity, not just compute | https://github.com/dwfirst/matrix_v01 |
 | mobile_server_book | `mobile_server_book` | Portable autonomous server node; no cloud, no fans, no subscriptions | https://github.com/dwfirst/mobile_server_book |
 | ai_module_cyberpunk | `ai_module_cyberpunk` | Brand concept for a luxury four-phone swarm dock | https://github.com/dwfirst/ai_module_cyberpunk |
+| cryo_quantum_node | `cryo_quantum_node` | Mobile, radiation-shielded 4-block hybrid cryo-quantum node (77 K NV-diamond core, Cryo-CMOS, optical DC bridge); TRL 2 | https://github.com/dwfirst/cryo_quantum_node |
+| Camera_multiverse | `Camera_multiverse` | 5-layer concentric cryogenic sensor array (77 K LN2 veto, CEvNS recoil core, algorithmic entropy sink); TRL 1–2 | https://github.com/dwfirst/Camera_multiverse |
+| quantum_sim | `quantum_sim` | Quantum-sensor entropy mitigation for embodied AI physical-world interfaces | https://github.com/dwfirst/quantum_sim |
+| strato_eye | `strato_eye` | High-altitude stratospheric persistent observation and relay platform | https://github.com/dwfirst/strato_eye |
+| simbiosis_homes | `simbiosis_homes` | Autonomous off-grid architectural habitat modules integrated with local compute | https://github.com/dwfirst/simbiosis_homes |
 
 ---
 
@@ -161,6 +167,8 @@ COGNITIVE_HAVEN is an umbrella concept. The following repositories describe indi
 | **Cascade-PIE** | The debate engine described in `cascade`. Decomposes a question, argues both sides, judges, and learns from feedback. |
 | **ARCH-MONOLITH** | The hardened physical bunker specification described in the repository of the same name. |
 | **hexacore-monolith** | The hexagonal chiplet architecture described in the repository of the same name. Design fiction. |
+| **Cryo-Quantum Node** | The mobile 77 K NV-diamond hybrid compute and optical bridge unit described in `cryo_quantum_node`. |
+| **Camera_multiverse** | Multi-domain concentric cryogenic sensor array (`Camera_multiverse`) capturing penetrating fields (muons, CEvNS, spin drift) to provide physical randomness and active entropy dumping. |
 
 ---
 
@@ -198,3 +206,4 @@ This work is licensed under **Creative Commons Attribution-NonCommercial-ShareAl
 
 * **Non-Commercial Use:** Free to read, fork, study, and build non-commercial prototypes with mandatory attribution to the author (Dwane Kimbrough / dwfirst).
 * **Commercial Use:** Commercial deployment, integration, or derivative commercial products require a separate commercial license agreement. Contact the author via GitHub (https://github.com/dwfirst).
+
